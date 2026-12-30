@@ -25,10 +25,11 @@ $messages = [
 <?php if (isset($messages[$status])): ?>
     <p class="alert alert-info"><?= $messages[$status] ?></p>
     <?php endif; ?>
+
     <form class="d-flex gap-2 mb-3">
         <input name="q" class="form-control" placeholder="Cari" value="<?= escape($keyword) ?>">
         <button class="btn btn-secondary">Cari</button>
-        <a href="form.php" class="btn btn-primary"></a>
+        <a href="form.php" class="btn btn-primary">Tambah</a>
         </form>
         <table class="table">
             <tr>
@@ -44,9 +45,11 @@ $messages = [
                     <td><?=escape($item['name']) ?></td>
                     <td><?=escape($item['category']) ?></td>
                     <td><?=$item['quantity'] ?></td>
-
+<td>
                     <form method="post" action="delete.php" onsubmit="return confirm('Padam?')">
-                        <a href="form.php?id=<?= $item['id'] ?>" class="btn btn-link">Padam</button>
+                        <a href="form.php?id=<?= $item['id'] ?>">Edit</a>
+                        <button name="id" value="<?= $item['id'] ?>" class="btn btn-link">Padam</button>
+                        <a href="form.php" class="btn btn-primary">Tambah</a>
             </form>
             </td>
             </tr>

@@ -12,8 +12,8 @@ $menu = ['index.php' => 'Peralatan', 'report.php' => 'Laporan'];?>
     <nav class="navbar navbar-expand navbar-dark bg-dark">
         <div class="container navbar-nav justify-content-start flex-wrap">
             <?php foreach ($menu as $page => $label): ?>
-                <a class="nav-link" href="<?= $page ?>"><?= $label ?><</a>
-                <?php endforach; ?>
+                <a class="nav-link" href="<?= $page ?>"><?= $label ?></a>
+                <?php endforeach; ?>
         </div>
     </nav>
 <main class="container py-4">
